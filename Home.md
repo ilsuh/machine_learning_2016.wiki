@@ -1,0 +1,1 @@
+Coursera "Введение в машинное обучение" by ВШЭ and Yandex
